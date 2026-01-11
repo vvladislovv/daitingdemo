@@ -6,17 +6,18 @@
   margin: 0;
   max-width: 100%;
   width: 100%;
-  max-height: 100%;
-  height: 100%;
+  max-height: calc(100vh - 120px);
+  max-height: calc(100dvh - 120px);
   display: flex;
   flex-direction: column;
   position: relative;
   transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease, box-shadow 0.3s ease;
   cursor: grab;
-  touch-action: pan-y pinch-zoom;
+  touch-action: pan-x pan-y;
   user-select: none;
   -webkit-user-select: none;
   animation: cardAppear 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: auto;
 }
 
 @keyframes cardAppear {

@@ -1,12 +1,13 @@
 .home-page {
-  height: 100vh;
-  height: 100dvh;
-  height: -webkit-fill-available;
+  min-height: 100vh;
+  min-height: 100dvh;
+  min-height: -webkit-fill-available;
   display: flex;
   flex-direction: column;
   animation: fadeIn 0.4s ease-out;
   background: white;
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: hidden;
 }
 
 .home-header {
@@ -78,9 +79,10 @@
   align-items: center;
   padding: 4px 8px;
   padding-bottom: calc(4px + env(safe-area-inset-bottom, 0px));
-  overflow: hidden;
+  overflow: visible;
   background: white;
   min-height: 0;
+  position: relative;
 }
 
 @media (max-width: 480px) {
