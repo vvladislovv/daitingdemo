@@ -1,0 +1,219 @@
+.filters-page {
+  min-height: 100vh;
+  background: #F5F5F7;
+  display: flex;
+  flex-direction: column;
+}
+
+.filters-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  padding-top: calc(20px + env(safe-area-inset-top, 0px));
+  background: #FFFFFF;
+  border-radius: 0 0 24px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 0;
+}
+
+.back-button,
+.reset-button {
+  padding: 8px 16px;
+  background: transparent;
+  color: var(--primary-color);
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.back-button:active,
+.reset-button:active {
+  background: var(--secondary-color);
+}
+
+.filters-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #1A1A1A;
+  letter-spacing: -0.5px;
+}
+
+.filters-content {
+  flex: 1;
+  padding: 24px 20px;
+  overflow-y: auto;
+  padding-bottom: 120px;
+  background: linear-gradient(180deg, #F8F9FF 0%, #F0F2FF 100%);
+}
+
+.filter-section {
+  margin-bottom: 32px;
+  background: white;
+  padding: 24px;
+  border-radius: 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 18px;
+  color: #1A1A1A;
+  letter-spacing: -0.3px;
+}
+
+.age-range {
+  display: flex;
+  gap: 20px;
+}
+
+.age-input-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.age-input-group label {
+  font-size: 15px;
+  color: #666666;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.age-input {
+  padding: 14px 18px;
+  border: 2px solid #E8E8E8;
+  border-radius: 16px;
+  font-size: 16px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: #FAFAFA;
+  color: #1A1A1A;
+  font-weight: 500;
+}
+
+.age-input:focus {
+  outline: none;
+  border-color: #4A90E2;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(74, 144, 226, 0.1);
+}
+
+.age-input::placeholder {
+  color: #999999;
+}
+
+.city-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.city-tag {
+  padding: 14px 18px;
+  background: #FAFAFA;
+  border: 2px solid #E8E8E8;
+  border-radius: 16px;
+  font-size: 14px;
+  color: #4A4A4A;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  text-align: center;
+  font-weight: 500;
+}
+
+.city-tag.active {
+  background: linear-gradient(135deg, #4A90E2 0%, #357ABD 100%);
+  border-color: #4A90E2;
+  color: white;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(74, 144, 226, 0.3);
+}
+
+.city-tag:active {
+  transform: scale(0.98);
+}
+
+.interests-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.interest-tag {
+  padding: 10px 18px;
+  background: #FAFAFA;
+  border: 2px solid #E8E8E8;
+  border-radius: 22px;
+  font-size: 14px;
+  color: #4A4A4A;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.interest-tag.active {
+  background: linear-gradient(135deg, #4A90E2 0%, #357ABD 100%);
+  border-color: #4A90E2;
+  color: white;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(74, 144, 226, 0.3);
+}
+
+.interest-tag:active {
+  transform: scale(0.98);
+}
+
+.filters-footer {
+  position: fixed;
+  bottom: 100px;
+  left: 0;
+  right: 0;
+  padding: 0 24px;
+  padding-bottom: calc(0px + env(safe-area-inset-bottom, 0px));
+  background: transparent;
+  z-index: 100;
+}
+
+.apply-button {
+  width: 100%;
+  padding: 18px 24px;
+  background: linear-gradient(135deg, #4A90E2 0%, #357ABD 100%);
+  color: white;
+  border-radius: 20px;
+  font-size: 17px;
+  font-weight: 700;
+  box-shadow: 0 6px 20px rgba(74, 144, 226, 0.4);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: none;
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+}
+
+.apply-button::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  transform: translate(-50%, -50%);
+  transition: width 0.5s, height 0.5s;
+}
+
+.apply-button:active::before {
+  width: 300%;
+  height: 300%;
+}
+
+.apply-button:active {
+  transform: scale(0.98);
+  box-shadow: 0 4px 16px rgba(74, 144, 226, 0.3);
+}
