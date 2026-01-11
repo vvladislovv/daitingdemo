@@ -30,7 +30,7 @@ if (window.Telegram?.WebApp) {
   
   tg.enableClosingConfirmation()
   tg.setHeaderColor('#4A90E2')
-  tg.setBackgroundColor('#F5F5F7')
+  tg.setBackgroundColor('#FFFFFF')
 }
 
 ReactDOM.createRoot(document.getElementById('root')).render(
